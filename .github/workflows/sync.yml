@@ -1,0 +1,25 @@
+name: Synchro offres Collective
+
+on:
+  schedule:
+    - cron: '17 4 * * *'   # tous les jours vers 5h17 (heure de Paris)
+  workflow_dispatch:        # bouton "Run workflow" pour lancer à la main
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node sync-jobs.mjs
+      - name: Enregistrer jobs.json si modifié
+        run: |
+          git config user.name "fynd-bot"
+          git config user.email "fynd-bot@users.noreply.github.com"
+          git add jobs.json
+          git diff --cached --quiet || (git commit -m "Offres Collective mises à jour" && git push)
