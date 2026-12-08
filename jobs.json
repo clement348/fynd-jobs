@@ -1,0 +1,488 @@
+{
+ "updatedAt": "2026-12-08T16:04:00.135Z",
+ "total": 25,
+ "jobs": [
+  {
+   "slug": "referent-lifesciences-editeur-de-solutions-lyonparis-1hvw",
+   "name": "Référent Lifesciences - Editeur de Solutions - Lyon/Paris",
+   "budgetBrief": "65 000€ - 80 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-07T09:11:35.233Z",
+   "projectTypes": [
+    "ERP"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "lead-avant-vente-ia-and-data-marketing-evq1",
+   "name": "Lead Avant-Vente IA & Data Marketing",
+   "budgetBrief": "90k€ fixe + 5k€ variable",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T13:51:09.340Z",
+   "projectTypes": [
+    "DATA_SCIENCE",
+    "MACHINE_LEARNING",
+    "CRM",
+    "BUSINESS_DEVELOPMENT"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "business-developer-it-cabinet-de-conseil-tech-lyon-bips",
+   "name": "Business Developer IT – Cabinet de conseil tech – Lyon",
+   "budgetBrief": "90k (package)",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T08:50:19.071Z",
+   "projectTypes": [],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Lyon, France",
+    "fullNameEnglish": "Lyon, France"
+   }
+  },
+  {
+   "slug": "architecte-solution-ia-lzzw",
+   "name": "Architecte Solution IA",
+   "budgetBrief": "80-90 k€ fixe + variable",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T08:40:43.540Z",
+   "projectTypes": [],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "cdi-developpeur-sage-x3-conseil-lyon-ou-paris-ly6m",
+   "name": "CDI - Développeur Sage X3 - Conseil - Lyon ou Paris",
+   "budgetBrief": "50 000€ -65 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T08:11:17.696Z",
+   "projectTypes": [
+    "ERP"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Lyon, France",
+    "fullNameEnglish": "Lyon, France"
+   }
+  },
+  {
+   "slug": "business-analyst-product-owner-crm-agence-de-conseil-uzkx",
+   "name": "Business Analyst / Product-Owner CRM - Agence de Conseil",
+   "budgetBrief": "50 000€ - 60 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T08:09:23.774Z",
+   "projectTypes": [
+    "PRODUCT_OWNERSHIP",
+    "CRM",
+    "ZOHO_CRM",
+    "SALESFORCE",
+    "HUBSPOT",
+    "BUSINESS_ANALYST",
+    "PROJECT_MANAGER"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "cdi-consultant-negoce-sage-x3-conseil-lyonparis-9ta1",
+   "name": "CDI - Consultant Négoce Sage X3 - Conseil - Lyon/Paris",
+   "budgetBrief": "50 000€ - 65 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T08:03:07.944Z",
+   "projectTypes": [],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Lyon, France",
+    "fullNameEnglish": "Lyon, France"
+   }
+  },
+  {
+   "slug": "chef-de-projet-crm-and-digital-agence-de-conseil-cdi-nmtl",
+   "name": "Chef de Projet CRM & Digital - Agence de Conseil - CDI",
+   "budgetBrief": "50 000€ - 68 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T08:01:43.633Z",
+   "projectTypes": [
+    "CRM",
+    "PROJECT_MANAGER"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "responsable-operationnel-de-comptes-erp-agence-de-conseil-lyon-ou-paris-h3r3",
+   "name": "Responsable Opérationnel de Comptes ERP - Agence de Conseil - Lyon ou Paris",
+   "budgetBrief": "60 000€ - 70 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T07:54:48.628Z",
+   "projectTypes": [
+    "ERP",
+    "PROJECT_MANAGER"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Lyon, France",
+    "fullNameEnglish": "Lyon, France"
+   }
+  },
+  {
+   "slug": "program-manager-crm-and-digital-agence-de-conseil-q8gb",
+   "name": "Program Manager CRM & Digital - Agence de Conseil",
+   "budgetBrief": "60 000€ - 75 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T07:46:14.985Z",
+   "projectTypes": [
+    "CRM",
+    "PROJECT_MANAGER",
+    "PROGRAM_MANAGER"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "architecte-dentreprise-si-agence-de-conseil-zskf",
+   "name": "Architecte d'Entreprise SI - Agence de Conseil",
+   "budgetBrief": "76 000 - 90 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T07:37:52.520Z",
+   "projectTypes": [
+    "CRM"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "associate-partner-architecte-dataiacloud-agence-de-conseil-tao3",
+   "name": "Associate Partner (Architecte Data/IA/Cloud) - Agence de Conseil",
+   "budgetBrief": "105 000€ - 110 000€ hors package",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T07:32:58.993Z",
+   "projectTypes": [
+    "DATABRICKS"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "manager-data-platforms-and-ai-engineering-agence-de-conseil-internationale-oeto",
+   "name": "Manager Data Platforms & AI Engineering - Agence de Conseil Internationale",
+   "budgetBrief": "75 000 - 85 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T07:30:14.119Z",
+   "projectTypes": [
+    "DATA_ENGINEERING",
+    "SNOWFLAKE",
+    "DATABRICKS",
+    "AI"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "lead-ia-agence-de-conseil-kqkk",
+   "name": "Lead IA - Agence de Conseil",
+   "budgetBrief": "60 000€ - 65 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-12-01T07:26:03.513Z",
+   "projectTypes": [
+    "AI",
+    "FINANCE",
+    "ERP",
+    "AI_ENGINEER"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Lyon, France",
+    "fullNameEnglish": "Lyon, France"
+   }
+  },
+  {
+   "slug": "data-engineer-senior-gcp-dataform-ex-developpeur-java-wiv9",
+   "name": "Data Engineer Senior GCP / Dataform – ex-développeur Java",
+   "budgetBrief": "60 k€ brut annuel fixe",
+   "workPreferences": [
+    "REMOTE",
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-11-18T07:44:50.982Z",
+   "projectTypes": [
+    "GOOGLE_CLOUD_PLATFORM",
+    "JAVA",
+    "GOOGLE_BIGQUERY",
+    "DBT",
+    "AIRFLOW"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "manager-data-platforms-and-ai-engineering-lead-tech-data-1px6",
+   "name": "Manager Data Platforms & AI Engineering / Lead Tech Data",
+   "budgetBrief": "75 000 € – 85 000 €",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-11-17T15:59:34.164Z",
+   "projectTypes": [
+    "DATA_ENGINEERING",
+    "PYTHON",
+    "POSTGRESQL",
+    "DATABRICKS",
+    "AI"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "analytics-engineer-scale-up-paris-caec",
+   "name": "Analytics Engineer - Scale-up - Paris",
+   "budgetBrief": "65000-90000",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-11-16T15:14:59.124Z",
+   "projectTypes": [
+    "PYTHON",
+    "ETL",
+    "AMAZON_REDSHIFT",
+    "AWS",
+    "DBT",
+    "AIRFLOW"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "chef-de-projet-infra-and-run-vtvj",
+   "name": "Chef de Projet infra & run",
+   "budgetBrief": "Up to 55 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-11-03T13:31:15.374Z",
+   "projectTypes": [
+    "ITIL",
+    "PROJECT_MANAGER"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "chef-de-projet-technique-back-end-ypyc",
+   "name": "Chef·fe de projet Digital - Editeur de Logiciel - (grand compte Luxe) - Paris",
+   "budgetBrief": "Up to 55 000 €",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-11-03T13:28:51.742Z",
+   "projectTypes": [
+    "BACKEND_DEVELOPER",
+    "PROJECT_MANAGER"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "head-of-business-unit-compte-strategique-paris-5i1i",
+   "name": "Directeur·rice de compte stratégique Luxe - Editeur de Logiciel - Paris",
+   "budgetBrief": "up to 95 000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-11-03T13:25:46.772Z",
+   "projectTypes": [
+    "DEVOPS",
+    "PROJECT_MANAGER"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "cdi-developpeur-salesforce-summit-partner-paris-5qsk",
+   "name": "CDI - Développeur Salesforce - Summit Partner - Paris",
+   "budgetBrief": "65000€",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-10-22T13:33:09.383Z",
+   "projectTypes": [
+    "SALESFORCE",
+    "SALESFORCE_APEX"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "directeur-de-projet-erp-iekg",
+   "name": "Directeur de Projet ERP",
+   "budgetBrief": "jusqu'à 75000",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-10-21T12:47:44.815Z",
+   "projectTypes": [
+    "ERP"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Lyon, France",
+    "fullNameEnglish": "Lyon, France"
+   }
+  },
+  {
+   "slug": "consultant-crm-hubspot-iznc",
+   "name": "Consultant CRM Hubspot - Remote France",
+   "budgetBrief": "Jusqu'à 55 000€ package",
+   "workPreferences": [
+    "REMOTE",
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-10-19T09:16:55.198Z",
+   "projectTypes": [
+    "CRM",
+    "HUBSPOT"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "France",
+    "fullNameEnglish": "France"
+   }
+  },
+  {
+   "slug": "data-engineer-databricks-confirme-a-senior-6oop",
+   "name": "Data Engineer Databricks (Confirmé à Senior)",
+   "budgetBrief": "50K€ – 85K€ package",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-09-22T14:45:42.757Z",
+   "projectTypes": [],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Paris, France",
+    "fullNameEnglish": "Paris, France"
+   }
+  },
+  {
+   "slug": "data-engineer-databricks-confirme-pnva",
+   "name": "Data Engineer Databricks confirmé",
+   "budgetBrief": "Entre 45 000€ et 65 000€ selon profil",
+   "workPreferences": [
+    "HYBRID"
+   ],
+   "isPermanentContract": true,
+   "publishedAt": "2026-09-07T09:30:27.533Z",
+   "projectTypes": [
+    "DATABRICKS",
+    "SOFTWARE_ENGINEER"
+   ],
+   "language": "fr",
+   "location": {
+    "fullNameFrench": "Lyon, France",
+    "fullNameEnglish": "Lyon, France"
+   }
+  }
+ ]
+}
